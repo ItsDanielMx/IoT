@@ -3,7 +3,7 @@ export class PostDataUseCase {
         this.dataRepository = dataRepository
     }
 
-    async execute(data) {
-        return this.dataRepository.postData(data)
+    async execute() {
+        return this.dataRepository.postData()
     }
 }

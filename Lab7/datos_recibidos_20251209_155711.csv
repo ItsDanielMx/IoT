@@ -1,0 +1,6 @@
+temp_C,humedad_porc,distancia_cm,luz_raw,luz_lux,regla_combinada_activa,regla_distancia_activa,regla_vent_peatonal_activa,timestamp
+59.6,21.0,85,662,1046.391,True,False,False,2025-12-09 15:56:33
+59.6,63.5,85,662,1046.391,False,False,False,2025-12-09 15:56:38
+59.6,63.5,85,3779,2.877214,False,False,True,2025-12-09 15:56:43
+59.6,63.5,85,610,1201.644,False,False,False,2025-12-09 15:56:49
+59.6,63.5,2,610,1201.644,False,True,False,2025-12-09 15:56:54
